@@ -1,0 +1,41 @@
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Machine Learning & AI Models (Heavy Files)
+*.pt
+*.onnx
+*.engine
+*.tflite 
+vosk-model-*/
+laptop_node/vosk-model-*/
+
+# Zip & Archive Files
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# User Data & Face Recognition Database
+known_faces.json
+laptop_node/known_faces.json
+
+# IDEs and System Files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs & Temporary Files
+*.log
+*.tmp

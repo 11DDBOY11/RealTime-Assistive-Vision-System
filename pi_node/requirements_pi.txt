@@ -1,0 +1,7 @@
+# Edge AI & Vision
+ultralytics
+openvino
+paho-mqtt>=2.0.0
+
+# Local Hardware Audio Alarm
+pygame

@@ -1,0 +1,14 @@
+[Unit]
+Description=Real-Time Edge Assistive Object Tracking Scanner
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 /home/pi/pi_node/pi_edge.py
+WorkingDirectory=/home/pi/pi_node
+StandardOutput=inherit
+StandardError=inherit
+Restart=always
+User=pi
+
+[Install]
+WantedBy=multi-user.target

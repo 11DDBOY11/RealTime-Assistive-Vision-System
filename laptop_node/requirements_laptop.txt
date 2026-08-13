@@ -1,0 +1,15 @@
+# Computer Vision & AI Models
+ultralytics
+openvino
+opencv-python
+
+# Network & API Communication
+paho-mqtt>=2.0.0
+requests
+
+# Text-to-Speech Engine
+pyttsx3
+
+#----------------------------------------------
+#pip install -r requirements_laptop.txt
+#-----------------------------------------------
